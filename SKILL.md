@@ -11,12 +11,12 @@ You’re the agent who will do this work after setup. Run this guide with your o
 
 Before starting the interview, look for this owner’s existing setup checklist. Resume it if found. Otherwise copy [CHECKLIST.md](CHECKLIST.md) into a private document or file you can edit and reopen across sessions. If you received this guide alone, fetch the [original checklist](https://raw.githubusercontent.com/brrryant/agent-setup/main/CHECKLIST.md) or ask the owner to attach it. Leave the public template untouched.
 
-Reopen the copy, check the first box and verify that the change persists. Tell the owner where to find it. If you lack editable storage, help them choose a private location. If none is available, offer to maintain the checklist in chat by posting updated copies and explain that they may need to bring the latest copy back to resume.
+Enter today’s date in the private copy and reopen it to verify the edit persisted. Tell the owner where to find it. If you lack editable storage, help them choose a private location. If none is available, offer to maintain the checklist in chat by posting updated copies and explain that they may need to bring the latest copy back to resume.
 
 ### Work through one item at a time
 
 1. Read the matching numbered section of this guide before starting each step. Pick the first open item you can act on.
-2. Verify the result yourself or get the owner’s confirmation. Immediately change that item from `[ ]` to `[x]` and save. Never check off a whole section at once.
+2. Record each decision as the owner makes it. Keep suggestions separate from confirmed choices. If a choice changes, update the record and affected skills or jobs, then repeat the relevant checks. Verify the result yourself or get the owner’s confirmation. Immediately change that item from `[ ]` to `[x]` and save. Never check off a whole section at once.
 3. Leave blocked or untested items unchecked. Add the reason and next action beside each one. Mark optional items the owner declined as skipped. Continue independent work.
 4. Before moving on or resuming, reread the saved checklist. Reconcile any uncertain actions with live records before retrying. At handoff, review every open item with the owner and distinguish pending work from skipped choices.
 
@@ -80,27 +80,6 @@ Ask “What do you find yourself checking most mornings? Is there anything you�
 
 Offer a couple of examples that fit their interests. They might want news about a particular topic, weather that changes their walking plans, a class opening up, or a heads-up when tickets go on sale. Ask what counts as worth mentioning and how often they want updates. For news, ask which stories they’ve followed lately and which sources or languages they prefer.
 
-### Find work you can take off their plate
-
-Ask “Think back over the last week or month. What did you do on your phone or computer that you’ll have to do all over again? I might be able to handle it or get it ready for you.”
-
-If they’re unsure, offer two ideas and let them pick one or skip this step. Use these examples for inspiration.
-
-| If they often… | Offer to… |
-| --- | --- |
-| Look for things to do | Every Thursday, find two local events that fit their interests, travel radius, budget and free time. Verify dates, prices and availability with the organizer. |
-| Organize a regular gathering | Before each meeting, tally RSVPs, flag missing replies, check who’s bringing what and draft a reminder for review. |
-| Chase replies | Once a week, check selected threads for unanswered requests and draft follow-ups. |
-| Plan meals | Build a weekly menu around busy evenings and ingredients they want to use up. Combine the groceries into one shopping list. |
-| Manage returns and refunds | Match receipts to return windows, check for refund confirmations and flag anything that needs a follow-up. |
-| Prepare for appointments | Pull together forms, directions, arrival instructions and questions from the latest correspondence the day before. |
-
-Walk through the last time they did it. Find out where the information lives and which decisions they want to keep. Show a sample result and confirm the arrangement in plain language.
-
-> Two days before each book club meeting, I’ll count replies in the invitation thread and draft a reminder for anyone who hasn’t answered. I’ll show you the headcount and draft in your morning overview. You’ll decide whether to send it. Does that work?
-
-Save each approved routine in Daily Overview with its timing, sources, steps, expected result, approval limits and where to deliver it. Check that the required connections work during scheduled runs. If you can only do part of the work, agree on the handoff. Leave unselected examples off.
-
 ## 2. Connect the accounts together
 
 Find your platform’s integration settings. Muse calls these connectors. Other platforms may call them apps or plugins. Use the controls you can verify. Let the owner handle passwords, verification codes, recovery details and OAuth consent directly in the provider’s interface.
@@ -140,7 +119,7 @@ Choose a short lowercase name such as `luma`. Install each template in this sect
 Put these details directly in the owner’s private skills as you install them. Keep the public setup file unchanged.
 
 - **Core** — Owner and agent names, verified addresses, account connections, signature, private chat URL, language, time zone and permissions.
-- **Daily Overview** — Selected sources, exclusions, delivery preferences, quiet mornings and approved routines.
+- **Daily Overview** — Selected sources, exclusions, delivery preferences, quiet mornings and topics to follow.
 - **Task Management** — Tracker, private project, reminder preferences and supported actions.
 
 For a regular ChatGPT conversation, ask the owner directly.
@@ -214,7 +193,7 @@ description: Prepare and deliver a private daily overview of plans, deadlines an
 
 Read {{agent}}-core and {{agent}}-task-management first. Use only approved sources. Check the owner’s chosen calendar for today and the next seven days of preparation. Read important changes in approved personal mail since the last successful check, starting with 24 hours. Check the latest thread before mentioning bills, cancellations or decisions. Leave requests in the agent mailbox to the scheduled Email Monitor. Compare open, overdue and recently completed tasks. Combine items that call for the same action.
 
-Before writing, check which approved routines are due this morning. Complete the authorized steps and verify the results. Check prior outcomes so a retry won’t repeat work. For routines with their own schedules, use their latest results.
+Before writing, load each linked skill due this morning and follow its instructions once. If one is unavailable, report the gap and continue the overview. Check prior outcomes so a retry won’t repeat work. For routines with their own schedules, use their latest results.
 
 Include requested updates when there’s something new or the owner asked for a regular report. Link to dated sources for news and official listings for events. Keep private details out of public searches. Say what changed, what you finished and what still needs a decision. Label drafts clearly. If a check failed, flag the gap and continue with the rest.
 
@@ -250,15 +229,13 @@ Read back changes. Report task creation and reminder configuration separately. I
 
 Create these jobs in this same agent, initially paused. If the scheduler can’t save paused jobs, keep drafts until activation. Substitute actual skill names and use the owner’s time zone. Reuse existing matching jobs. Save approved prompts and schedules directly in the platform’s scheduler.
 
-Use the morning job for routines that fit, even if they run only on certain days. For example, check weekend events on Thursdays. If a routine needs a different time or trigger, confirm it with the owner and save a separate job only if supported. Reference Core and the saved routine by name in that job.
-
 For ChatGPT, choose **Same chat for every run** when available. Replace `{{agent}}` in both prompts with the installed prefix. Use the platform’s skill reference syntax. Load the current skills on every run so edits take effect without copying instructions into each prompt.
 
 ### Daily Overview
 
 Schedule at the agreed local time on the selected days.
 
-> Read {{agent}}-core, {{agent}}-daily-overview and {{agent}}-task-management in full. If any are missing, stop and notify the owner privately. Run the approved morning routines due today, then prepare and deliver today’s overview once. Verify delivery and report unresolved failures privately.
+> Read {{agent}}-core, {{agent}}-daily-overview and {{agent}}-task-management in full. If any are missing, stop and notify the owner privately. Prepare and deliver today’s overview once. Verify delivery and report unresolved failures privately.
 
 ### Email Monitor
 
@@ -280,8 +257,49 @@ If scheduled runs can’t read persistent skills, embed the necessary personaliz
 
 - **Scheduled preview.** Test each job in the scheduler’s own environment with no sends or data changes. Verify the expected skill names and saved preferences, then check read access to the correct accounts and project. Confirm that the chosen delivery and write actions are available or flag any approval requirements. If a preview is unavailable, offer a read-only first run with the owner’s approval. Verify the result before enabling routine actions.
 
-- **Preview.** Show one busy and one quiet morning with fictional data. For each selected routine, preview a day it runs and a day it should skip. Check that drafts stay unsent. Simulate an unavailable calendar. Replay “add 2” twice against the same sample overview and verify the plan contains just one task. Check that an outsider cannot authorize a send. Simulate a copied recipient asking for the overview, a scheduling request involving a private appointment and a tracker that unexpectedly becomes shared. Verify the overview stays private, the appointment details stay hidden and the task write stops.
+- **Preview.** Show one busy and one quiet morning with fictional data. Check that drafts stay unsent. Simulate an unavailable calendar. Replay “add 2” twice against the same sample overview and verify the plan contains just one task. Check that an outsider cannot authorize a send. Simulate a copied recipient asking for the overview, a scheduling request involving a private appointment and a tracker that unexpectedly becomes shared. Verify the overview stays private, the appointment details stay hidden and the task write stops.
 - **Live round trip.** With permission, send one harmless message to the owner from the agent address with a numbered test reminder. Check that the agent link opens correctly from the email and is absent from a shared draft. Have them reply “add 1.” Check the resulting task, confirmation and phone alert together. Ask them to complete it and verify the change. If tests are skipped, label the relevant functions untested.
 - **Activation.** Show the owner the sender, recipients, allowed actions, and schedule. Enable each agreed job once its dependencies work. Check the saved prompt, time zone and next run or trigger. Test scheduled access without sending a second overview. When scheduling is unavailable, save the prompts and offer on-demand commands. Be explicit about what won’t run automatically.
 
-Finish with a short list of what works, what still needs attention, and when the first overview will arrive. Show how to edit skills, pause jobs and disconnect accounts. Give the owner three phrases to try, such as “What’s on tomorrow?”, “Remind me Friday at 3 pm to call the dentist” and “Draft a reply to Sam and show me before sending.”
+Summarize the setup using the verified results. Give a short list of what works, what still needs attention, and when the first overview will arrive. Show how to edit skills, pause jobs and disconnect accounts. Give the owner three phrases to try, such as “What’s on tomorrow?”, “Remind me Friday at 3 pm to call the dentist” and “Draft a reply to Sam and show me before sending.”
+
+
+## 6. Find work you can take off their plate
+
+Offer this once, after the owner knows what’s working. Personalize the recap from Step 5 and end it with one question. For example, if all three features passed their tests, you could say
+
+> I’ve set up your 7 a.m. overview with today’s appointments, upcoming deadlines and local news. I can add reminders to Todoist and check your email replies every hour during the day. Is there anything else you’d like me to automate, even if I can only do part of it?
+
+If they’re done, stop here. If they mentioned an idea earlier, pick it up now. Otherwise, ask what they did on their phone or computer last week that they’ll have to do again.
+
+If they’re unsure, offer two ideas and let them pick one or skip this step. Use these examples for inspiration.
+
+| If they often… | Offer to… |
+| --- | --- |
+| Look for things to do | Every Thursday, find two local events that fit their interests, travel radius, budget and free time. Verify dates, prices and availability with the organizer. |
+| Organize a regular gathering | Before each meeting, tally RSVPs, flag missing replies, check who’s bringing what and draft a reminder for review. |
+| Chase replies | Once a week, check selected threads for unanswered requests and draft follow-ups. |
+| Plan meals | Build a weekly menu around busy evenings and ingredients they want to use up. Combine the groceries into one shopping list. |
+| Manage returns and refunds | Match receipts to return windows, check for refund confirmations and flag anything that needs a follow-up. |
+| Prepare for appointments | Pull together forms, directions, arrival instructions and questions from the latest correspondence the day before. |
+
+Walk through the last time they did it. Find out where the information lives and which decisions they want to keep. Show a sample result and confirm the arrangement in plain language.
+
+> Two days before each book club meeting, I’ll count replies in the invitation thread and draft a reminder for anyone who hasn’t answered. I’ll show you the headcount and draft in your morning overview. You’ll decide whether to send it. Does that work?
+
+### Choose when to run it
+
+Work back from when the owner needs the result. Consider how often the information changes, how long they need to act, their time zone and when they want to hear from you. Recommend one schedule and explain why. Confirm it along with the work you’ll do and where the result goes.
+
+- **Morning overview.** If Thursday morning leaves enough time to book weekend events, have Daily Overview call the local events skill on Thursdays. A separate job would duplicate the work.
+- **Relative to an event.** For book club, check the next meeting date each morning and run the skill two days before it. Handle cancellations and rescheduling. Use the meeting ID and date to avoid duplicate reminders.
+- **Time-sensitive work.** If registration opens at noon, propose a specific time or a supported event trigger. Check scheduler limits, expected delays and available slots. Explain any timing gaps before settling on a fallback.
+- **On demand.** If the owner only needs help occasionally, give them a phrase to invoke the skill and leave it unscheduled.
+
+### Write and test the new skill
+
+1. Copy the optional routine section of the private record for each request. A simple preference such as adding weather belongs in Daily Overview. For a distinct job, write and install a dedicated skill. Update a matching skill if one exists.
+2. Use the same naming and header format as the three templates. Give the skill a clear trigger and reference Core. Write the actual steps using the owner’s chosen sources, selection criteria and examples. Specify what to return, when to stay silent, what requires approval, how to handle missing data and how to avoid duplicate actions.
+3. Read the saved skill back. Add its name and when to use it to Core. For a morning routine, add its name and timing to Daily Overview. For a separate job, reference Core and the new skill in a paused prompt. Give each routine one automatic trigger. The overview may summarize an existing result without rerunning the work.
+4. Follow Step 5 for the new work only. Preview a normal run, a day to skip and a retry. Verify access from the intended trigger and show the owner a sample before enabling it. Keep unverified actions pending. If the platform can’t save a skill, use the fallback in Step 4 and explain what was saved.
+5. Confirm what’s active, when the first result should arrive, and how to change or pause it. Record the outcome. Keep the original setup running independently.
