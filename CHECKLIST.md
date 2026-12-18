@@ -1,10 +1,9 @@
 # Personal agent setup checklist
 
-Use a private working copy. Follow the matching section in SKILL.md for each step. Check each item as soon as you verify it. Leave unfinished items open with a brief next action. Label declined or irrelevant items “Skipped” and say why. Keep passwords, account details and private messages out of this checklist.
+Use a private working copy of this checklist. Follow the matching section in SKILL.md for each step. Check each item as soon as you verify it. Leave unfinished items open with a brief next action. Label declined or irrelevant items “Skipped” and say why. Keep passwords, account details and private messages out of this checklist.
 
 ## 1. Start with their morning
 
-- [ ] Save a private copy of this checklist, reopen it and confirm you can edit it.
 - [ ] Check which skills, schedules and connections already exist and what this platform supports.
 - [ ] Confirm names, language and local time zone.
 - [ ] Show the sample overview and ask what to include or leave out.
