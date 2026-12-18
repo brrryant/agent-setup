@@ -6,4 +6,6 @@ Give your personal agent [SKILL.md](SKILL.md) in a private conversation and ask 
 
 The guide covers a dedicated Gmail account, calendar access, task tracking and privacy settings. It includes three skill templates (Core, Daily Overview and Task Management) and two scheduled prompts (Daily Overview and Email Monitor).
 
+During setup, tell your agent what you check often or do every week. It can find local events, track replies for a recurring gathering or prepare a shopping list. You decide what it can handle and what needs your approval.
+
 Your agent saves the configuration in its own platform. Available features depend on the platform and connected apps. Review the permissions each app requests. Instructions alone can’t restrict an app’s access.

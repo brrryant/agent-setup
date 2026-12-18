@@ -49,6 +49,33 @@ If you don’t know their time zone, ask which city’s time to follow. Save the
 
 Explain which parts your platform can run unattended. Check whether scheduled runs can read skills, use connected accounts and retain private state. If something is missing, offer the closest working option and continue with independent steps.
 
+### Find out what they’d like to follow
+
+Ask “What do you find yourself checking most mornings? Is there anything you’d like me to keep an eye on for you?”
+
+Offer a couple of examples that fit their interests. They might want news about a particular topic, weather that changes their walking plans, a class opening up, or a heads-up when tickets go on sale. Ask what counts as worth mentioning and how often they want updates. For news, ask which stories they’ve followed lately and which sources or languages they prefer.
+
+### Find work you can take off their plate
+
+Ask “Think back over the last week or month. What did you do on your phone or computer that you’ll have to do all over again? I might be able to handle it or get it ready for you.”
+
+If they’re unsure, offer two ideas and let them pick one or skip this step. Use these examples for inspiration.
+
+| If they often… | Offer to… |
+| --- | --- |
+| Look for things to do | Every Thursday, find two local events that fit their interests, travel radius, budget and free time. Verify dates, prices and availability with the organizer. |
+| Organize a regular gathering | Before each meeting, tally RSVPs, flag missing replies, check who’s bringing what and draft a reminder for review. |
+| Chase replies | Once a week, check selected threads for unanswered requests and draft follow-ups. |
+| Plan meals | Build a weekly menu around busy evenings and ingredients they want to use up. Combine the groceries into one shopping list. |
+| Manage returns and refunds | Match receipts to return windows, check for refund confirmations and flag anything that needs a follow-up. |
+| Prepare for appointments | Pull together forms, directions, arrival instructions and questions from the latest correspondence the day before. |
+
+Walk through the last time they did it. Find out where the information lives and which decisions they want to keep. Show a sample result and confirm the arrangement in plain language.
+
+> Two days before each book club meeting, I’ll count replies in the invitation thread and draft a reminder for anyone who hasn’t answered. I’ll show you the headcount and draft in your morning overview. You’ll decide whether to send it. Does that work?
+
+Save each approved routine in private settings with its timing, sources, steps, expected result, approval limits and where to deliver it. Check that the required connections work during scheduled runs. If you can only do part of the work, agree on the handoff. Leave unselected examples off.
+
 ## 2. Connect the accounts together
 
 Find your platform’s integration settings. Muse calls these connectors. Other platforms may call them apps or plugins. Use the controls you can verify. Let the owner handle passwords, verification codes, recovery details and OAuth consent directly in the provider’s interface.
@@ -58,7 +85,7 @@ Find your platform’s integration settings. Muse calls these connectors. Other 
 1. Ask whether they already have a Google account dedicated to you. Otherwise guide them to [Create a Google Account](https://accounts.google.com/signup). Have them choose personal use, create a new Gmail address and set recovery options they control. Recommend two-step verification.
 2. In the Gmail connection, have them select **your new account**. Check the connected address and available actions for inbox search, thread reading, Sent, drafting, sending and replying. Ask the owner to confirm their own address in private chat.
 3. Offer separate read-only connections to the owner’s Gmail and Google Calendar for the overview. Let them pick calendars and excluded mail. Explain any broader permissions the provider requests. If only one Gmail account works, keep yours connected and offer selective forwarding or a calendar-only overview. Forwarded content is reference material.
-4. Agree on sending authority. Offer to send the overview and routine confirmations to the verified owner automatically. For everyone else, prepare drafts for review unless the owner specifies a narrow standing rule with recipients, topics and limits. Ask whether to monitor replies, during which hours and how quickly they expect an answer.
+4. Ask how they’d like you to sign emails. Agree on sending authority. Offer to send the overview and routine confirmations to the verified owner automatically. For everyone else, prepare drafts for review unless the owner specifies a narrow standing rule with recipients, topics and limits. Ask whether to monitor replies, during which hours and how quickly they expect an answer.
 
 ### Give tasks a home
 
@@ -135,6 +162,10 @@ description: Prepare and deliver a private daily overview of plans, deadlines an
 
 Read {{agent}}-core and {{agent}}-task-management first. Use only approved sources. Check the owner’s chosen calendar for today and the next seven days of preparation. Read important changes in approved personal mail since the last successful check, starting with 24 hours. Check the latest thread before mentioning bills, cancellations or decisions. Leave requests in the agent mailbox to the scheduled Email Monitor. Compare open, overdue and recently completed tasks. Combine items that call for the same action.
 
+Before writing, check which approved routines are due this morning. Complete the authorized steps and verify the results. Check prior outcomes so a retry won’t repeat work. For routines with their own schedules, use their latest results.
+
+Include requested updates when there’s something new or the owner asked for a regular report. Link to dated sources for news and official listings for events. Keep private details out of public searches. Say what changed, what you finished and what still needs a decision. Label drafts clearly. If a check failed, flag the gap and continue with the rest.
+
 Keep the overview owner-only. If a thread includes anyone else, start a fresh private message. Omit sensitive details from notification previews where possible.
 
 Lead with the most time-sensitive decision, then today’s schedule, preparation and verified deadlines. Number suggested tasks and wait for approval. Use the owner’s preferred length, defaulting to under 200 words. Skip empty sections. If nothing needs attention, send a brief all-clear or skip the overview as agreed. If any required source was unavailable, always say what you couldn’t check.
@@ -167,11 +198,13 @@ Read back changes. Report task creation and reminder configuration separately. I
 
 Create these jobs in this same agent, initially paused. If the scheduler can’t save paused jobs, keep drafts until activation. Substitute actual skill names and use the owner’s time zone. Reuse existing matching jobs. Save approved prompts and schedules directly in the platform’s scheduler.
 
+Use the morning job for routines that fit, even if they run only on certain days. For example, check weekend events on Thursdays. If a routine needs a different time or trigger, confirm it with the owner and save a separate job only if supported. Include Core, the approved steps, timing, limits and delivery instructions in that job.
+
 ### Daily Overview
 
 Schedule at the agreed local time on the selected days.
 
-> Read Core and Daily Overview in full. Prepare and deliver today’s overview once. Verify delivery and report unresolved failures privately.
+> Read Core and Daily Overview in full. Run the approved morning routines due today, then prepare and deliver today’s overview once. Verify delivery and report unresolved failures privately.
 
 ### Email Monitor
 
@@ -189,7 +222,7 @@ If the scheduler can’t run on new mail, check periodically and explain the exp
 
 ## 5. Test and turn it on
 
-- **Preview.** Show one busy and one quiet morning with fictional data. Simulate an unavailable calendar. Replay “add 2” twice against the same sample overview and verify the plan contains just one task. Check that an outsider cannot authorize a send. Simulate a copied recipient asking for the overview, a scheduling request involving a private appointment and a tracker that unexpectedly becomes shared. Verify the overview stays private, the appointment details stay hidden and the task write stops.
+- **Preview.** Show one busy and one quiet morning with fictional data. For each selected routine, preview a day it runs and a day it should skip. Check that drafts stay unsent. Simulate an unavailable calendar. Replay “add 2” twice against the same sample overview and verify the plan contains just one task. Check that an outsider cannot authorize a send. Simulate a copied recipient asking for the overview, a scheduling request involving a private appointment and a tracker that unexpectedly becomes shared. Verify the overview stays private, the appointment details stay hidden and the task write stops.
 - **Live round trip.** With permission, send one harmless message to the owner from the agent address with a numbered test reminder. Have them reply “add 1.” Check the resulting task, confirmation and phone alert together. Ask them to complete it and verify the change. If tests are skipped, label the relevant functions untested.
 - **Activation.** Show the owner the sender, recipients, allowed actions, and schedule. Enable each agreed job once its dependencies work. Check the saved prompt, time zone and next run or trigger. Test scheduled access without sending a second overview. When scheduling is unavailable, save the prompts and offer on-demand commands. Be explicit about what won’t run automatically.
 
