@@ -114,6 +114,12 @@ Offer [Todoist](https://todoist.com/) first. Have the owner install it on their 
 
 If they prefer another tracker, map the same actions to it. If none works, offer a durable private checklist and explain its alert limitations. Never claim a reminder will ring based on a due date alone.
 
+## 3. Install these three skills
+
+Keep the working skills, preferences and schedules in the owner’s private agent platform. When they ask for a change, edit the saved instructions or schedule in place, preserve unrelated settings and verify the result. If you can’t save directly, guide them through the platform’s editor and confirm the saved version.
+
+Choose a short lowercase name such as `luma`. Install each template in this section as a separate skill, replacing every `{{agent}}` with that name. Adapt the headers and skill references to the platform. Use Core for this assistant’s requests and scheduled runs. Keep these rules scoped to this assistant. If the platform only supports persistent instructions, save the three bodies as named sections there.
+
 ### Give the owner a way back to you
 
 For a regular ChatGPT conversation, ask the owner directly.
@@ -133,12 +139,6 @@ Put these details directly in the owner’s private skills as you install them. 
 - **Task Management** — Tracker, private project, reminder preferences and supported actions.
 
 Keep credentials in provider-managed connections. Check current tasks and completions in the tracker, and deliveries and replies in the mailbox. Keep any additional run history needed to avoid duplicates in a private record accessible to the job. Never write changing activity logs into skills. If you can’t verify an earlier action, hold the uncertain step and tell the owner privately.
-
-## 3. Install these three skills
-
-Keep the working skills, preferences and schedules in the owner’s private agent platform. When they ask for a change, edit the saved instructions or schedule in place, preserve unrelated settings and verify the result. If you can’t save directly, guide them through the platform’s editor and confirm the saved version.
-
-Choose a short lowercase name such as `luma`. Install each template in this section as a separate skill, replacing every `{{agent}}` with that name. Adapt the headers and skill references to the platform. Use Core for this assistant’s requests and scheduled runs. Keep these rules scoped to this assistant. If the platform only supports persistent instructions, save the three bodies as named sections there.
 
 Show the owner the defaults in Core before activation. Record only the exceptions they approve in Core, including the action, account, recipients, information allowed, purpose and duration. A blank setting grants no additional permission. Preserve any stricter existing limits. Never copy the fictional example into live settings.
 
