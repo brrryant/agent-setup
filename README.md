@@ -1,5 +1,7 @@
 # Personal Agent Setup
 
+You can start in one regular private ChatGPT conversation with scheduled tasks. No Dot is required.
+
 Give your personal agent [SKILL.md](SKILL.md) in a private conversation and ask it to walk you through setup. If it can’t open links, download the file and attach it.
 
 > Run this setup skill with me. You’re the assistant I want to set up. Walk me through one step at a time and verify what works.
