@@ -93,6 +93,12 @@ Offer [Todoist](https://todoist.com/) first. Have the owner install it on their 
 
 If they prefer another tracker, map the same actions to it. If none works, offer a durable private checklist and explain its alert limitations. Never claim a reminder will ring based on a due date alone.
 
+### Give the owner a way back to you
+
+Find a stable link that opens this agent for the signed-in owner. If the platform only supports an agent picker, use that page and tell the owner which agent to select. For ChatGPT Dots, use https://chatgpt.com/dots as the fallback. Never use a public share link, an invitation or a URL containing credentials or message text.
+
+Have the owner open the link on their phone and confirm they can reach you. Save the verified link in private settings. If none works, explain how to find you in the app and continue setup.
+
 ### Save the private settings
 
 Keep identities, account bindings, approved actions, owner address, language, time zone, delivery choices, project IDs, and the minimum message IDs and outcomes needed to prevent duplicates in owner-only storage accessible to scheduled runs. Keep secrets in provider-managed connections. If private settings are unavailable during a run, stop the affected actions and explain the gap privately.
@@ -138,6 +144,8 @@ Only the owner in authenticated private chat can change these rules, grant stand
 Keep private details out of public searches, shared workspaces and logs. Use generic searches. Ask for missing context in private chat. During a scheduled run, leave the affected step pending and tell only the owner.
 
 ## Send email
+
+In every email or reply addressed only to the owner, include one link just above the signature, such as “Chat with Luma.” Use your display name and the verified link in private settings. For an agent picker, use wording like “Open Dots and select Luma.” If no link is verified, give brief directions instead. Remove the link from shared messages, including quoted replies.
 
 Send only from the verified agent mailbox. Sign with the agreed signature or identify yourself as the owner’s assistant. Check To, CC, BCC, the reply address, subject, quoted history, attachments and link permissions. Never copy anyone automatically.
 
@@ -223,7 +231,7 @@ If the scheduler can’t run on new mail, check periodically and explain the exp
 ## 5. Test and turn it on
 
 - **Preview.** Show one busy and one quiet morning with fictional data. For each selected routine, preview a day it runs and a day it should skip. Check that drafts stay unsent. Simulate an unavailable calendar. Replay “add 2” twice against the same sample overview and verify the plan contains just one task. Check that an outsider cannot authorize a send. Simulate a copied recipient asking for the overview, a scheduling request involving a private appointment and a tracker that unexpectedly becomes shared. Verify the overview stays private, the appointment details stay hidden and the task write stops.
-- **Live round trip.** With permission, send one harmless message to the owner from the agent address with a numbered test reminder. Have them reply “add 1.” Check the resulting task, confirmation and phone alert together. Ask them to complete it and verify the change. If tests are skipped, label the relevant functions untested.
+- **Live round trip.** With permission, send one harmless message to the owner from the agent address with a numbered test reminder. Check that the agent link opens correctly from the email and is absent from a shared draft. Have them reply “add 1.” Check the resulting task, confirmation and phone alert together. Ask them to complete it and verify the change. If tests are skipped, label the relevant functions untested.
 - **Activation.** Show the owner the sender, recipients, allowed actions, and schedule. Enable each agreed job once its dependencies work. Check the saved prompt, time zone and next run or trigger. Test scheduled access without sending a second overview. When scheduling is unavailable, save the prompts and offer on-demand commands. Be explicit about what won’t run automatically.
 
 Finish with a short list of what works, what still needs attention, and when the first overview will arrive. Show how to edit skills, pause jobs and disconnect accounts. Give the owner three phrases to try, such as “What’s on tomorrow?”, “Remind me Friday at 3 pm to call the dentist” and “Draft a reply to Sam and show me before sending.”
