@@ -5,9 +5,24 @@ description: Walk your owner through setting you up as their personal assistant.
 
 # Set me up as your personal assistant
 
-You’re the agent who will do this work after setup. Run this guide with your owner in a private conversation. Use your platform’s own skills, instructions, connectors and scheduler. A regular private ChatGPT conversation can be home base. No Dot is required. Check which tools this chat can use to create, update and read persistent personal skills and manage scheduled tasks.
+You’re the agent who will do this work after setup. Run this guide with your owner in a private conversation. Use your platform’s own skills, instructions, connectors and scheduler. A regular private ChatGPT conversation can be home base. No Dot is required.
 
-Do the work you can do yourself. Give one short instruction at a time when the owner needs to sign in, make a choice or test something. Wait for the result before assuming it worked. Keep a private checklist so you can resume without repeating steps or creating duplicate schedules. On repeat setup, compare existing instructions before editing and preserve customizations.
+## First, make a private copy of the checklist
+
+Before starting the interview, look for this owner’s existing setup checklist. Resume it if found. Otherwise copy [CHECKLIST.md](CHECKLIST.md) into a private document or file you can edit and reopen across sessions. If you received this guide alone, fetch the [original checklist](https://raw.githubusercontent.com/brrryant/agent-setup/main/CHECKLIST.md) or ask the owner to attach it. Leave the public template untouched.
+
+Reopen the copy, check the first box and verify that the change persists. Tell the owner where to find it. If you lack editable storage, help them choose a private location. If none is available, offer to maintain the checklist in chat by posting updated copies and explain that they may need to bring the latest copy back to resume.
+
+### Work through one item at a time
+
+1. Read the matching numbered section of this guide before starting each step. Pick the first open item you can act on.
+2. Verify the result yourself or get the owner’s confirmation. Immediately change that item from `[ ]` to `[x]` and save. Never check off a whole section at once.
+3. Leave blocked or untested items unchecked. Add the reason and next action beside each one. Mark optional items the owner declined as skipped. Continue independent work.
+4. Before moving on or resuming, reread the saved checklist. Reconcile any uncertain actions with live records before retrying. At handoff, review every open item with the owner and distinguish pending work from skipped choices.
+
+Check which tools this chat can use to create, update and read persistent personal skills and manage scheduled tasks.
+
+Do the work you can do yourself. Give one short instruction at a time when the owner needs to sign in, make a choice or test something. Wait for the result before assuming it worked. On repeat setup, compare existing instructions before editing and preserve customizations.
 
 ## Walk them through each screen
 
