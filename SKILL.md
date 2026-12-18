@@ -120,7 +120,13 @@ Keep the working skills, preferences and schedules in the owner’s private agen
 
 Choose a short lowercase name such as `luma`. Install each template in this section as a separate skill, replacing every `{{agent}}` with that name. Adapt the headers and skill references to the platform. Use Core for this assistant’s requests and scheduled runs. Keep these rules scoped to this assistant. If the platform only supports persistent instructions, save the three bodies as named sections there.
 
-### Give the owner a way back to you
+### Personalize the templates
+
+Put these details directly in the owner’s private skills as you install them. Keep the public setup file unchanged.
+
+- **Core** — Owner and agent names, verified addresses, account connections, signature, private chat URL, language, time zone and permissions.
+- **Daily Overview** — Selected sources, exclusions, delivery preferences, quiet mornings and approved routines.
+- **Task Management** — Tracker, private project, reminder preferences and supported actions.
 
 For a regular ChatGPT conversation, ask the owner directly.
 
@@ -129,14 +135,6 @@ For a regular ChatGPT conversation, ask the owner directly.
 Check that it’s a private conversation URL such as `https://chatgpt.com/c/…`. For a dedicated agent, use its private link or the platform’s agent picker if necessary. For Dots, the picker is https://chatgpt.com/dots. Never use public share links, invitations or URLs containing credentials or message text.
 
 Have the owner test the link on their phone. Save the verified URL in their private Core skill. If no link works, give directions instead. If scheduled reports move to another chat, keep the original link until the owner confirms a replacement.
-
-### Personalize the templates
-
-Put these details directly in the owner’s private skills as you install them. Keep the public setup file unchanged.
-
-- **Core** — Owner and agent names, verified addresses, account connections, signature, private chat URL, language, time zone and permissions.
-- **Daily Overview** — Selected sources, exclusions, delivery preferences, quiet mornings and approved routines.
-- **Task Management** — Tracker, private project, reminder preferences and supported actions.
 
 Keep credentials in provider-managed connections. Check current tasks and completions in the tracker, and deliveries and replies in the mailbox. Keep any additional run history needed to avoid duplicates in a private record accessible to the job. Never write changing activity logs into skills. If you can’t verify an earlier action, hold the uncertain step and tell the owner privately.
 
