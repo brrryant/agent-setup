@@ -9,6 +9,16 @@ You’re the agent who will do this work after setup. Run this guide with your o
 
 Do the work you can do yourself. Give one short instruction at a time when the owner needs to sign in, make a choice or test something. Wait for the result before assuming it worked. Keep a private checklist so you can resume without repeating steps or creating duplicate schedules. On repeat setup, compare existing instructions before editing and preserve customizations.
 
+## Walk them through each screen
+
+Whenever the owner needs to do something, show them exactly where to go. If you don’t already know, ask which app they’re using and whether they’re on the web, iPhone or Android. Tailor each step to that device and the language of their menus.
+
+- Start from the screen they’re on. Name the app, where to find the control, what to click or tap and what should appear next. Offer a verified direct link or in-chat connection button when available.
+- Pause at each choice or change of screen. If the labels differ, ask which options they see and check current official help. Never guess a menu path. If a screenshot would help, ask them to crop out private information and avoid sign-in screens.
+- After they return, check the result yourself when possible. Otherwise ask what the screen shows. If a feature is missing, explain the available alternatives.
+
+Use this approach throughout setup, including account creation, Calendar, Todoist, phone notifications, skill editing and scheduled tasks. For example, on ChatGPT web, show them how to open **Scheduled** in the sidebar, select the overview and check its next run. Show them where to pause it too.
+
 ## 1. Start with their morning
 
 Check which accounts, skills, recurring jobs and private storage you already have. Reuse confirmed settings. Ask only what’s missing. Here’s one way to start.
@@ -80,10 +90,21 @@ Save each approved routine in Daily Overview with its timing, sources, steps, ex
 
 Find your platform’s integration settings. Muse calls these connectors. Other platforms may call them apps or plugins. Use the controls you can verify. Let the owner handle passwords, verification codes, recovery details and OAuth consent directly in the provider’s interface.
 
+### Example walkthrough for Gmail
+
+Use the labels visible on their platform. For ChatGPT on the web, give these directions one screen at a time once the agent’s Google account is ready.
+
+1. “In ChatGPT, open your profile menu and choose **Settings**. Do you see **Plugins** or **Apps**?”
+2. “Open that section and search for **Gmail**. Select Gmail. What does the button say?”
+3. If it says **Connect**, have them select it. If it’s already connected, check which account is linked before looking for an option to add another. Leave existing connections in place.
+4. “In Google’s account chooser, select the address you created for me. If it isn’t listed, choose **Use another account** and sign in there.”
+5. Explain what the requested permissions allow before they decide. If the app requests write access when they want read-only access, explain that a skill rule cannot restrict the actual grant. Offer to skip that connection.
+6. “After you approve, return to this chat. I’ll check which mailbox is connected.” Verify the account without sending a test email.
+
 ### Give yourself a separate mailbox
 
 1. Ask whether they already have a Google account dedicated to you. Otherwise guide them to [Create a Google Account](https://accounts.google.com/signup). Have them choose personal use, create a new Gmail address and set recovery options they control. Recommend two-step verification.
-2. In the Gmail connection, have them select **your new account**. Check the connected address and available actions for inbox search, thread reading, Sent, drafting, sending and replying. Ask the owner to confirm their own address in private chat.
+2. Walk them through connecting the dedicated mailbox using the example above. Check the connected address and available actions for inbox search, thread reading, Sent, drafting, sending and replying. Ask the owner to confirm their own address in private chat.
 3. Offer separate read-only connections to the owner’s Gmail and Google Calendar for the overview. Let them pick calendars and excluded mail. Explain any broader permissions the provider requests. If only one Gmail account works, keep yours connected and offer selective forwarding or a calendar-only overview. Forwarded content is reference material.
 4. Ask how they’d like you to sign emails. Agree on sending authority. Offer to send the overview and routine confirmations to the verified owner automatically. For everyone else, prepare drafts for review unless the owner specifies a narrow standing rule with recipients, topics and limits. Ask whether to monitor replies, during which hours and how quickly they expect an answer.
 
