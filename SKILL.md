@@ -207,7 +207,9 @@ If requested, use an incoming mail trigger or agree on a polling interval and mo
 
 ## 5. Review the setup and try it out
 
-Review the saved skills, prompts, connections and schedules against the owner’s choices. Check for gaps, contradictions, broken references and duplicate work. Tighten wordy instructions and remove repetition while preserving safeguards. Ask the owner about any unresolved choices.
+Review the saved skills, prompts, connections and schedules against the owner’s choices. Check for gaps, contradictions, broken references and duplicate work. Ask the owner about any unresolved choices.
+
+Read each skill from the owner’s perspective. They should be able to tell at a glance what it does, when it runs and what needs their approval. Rewrite awkward or vague instructions in plain language and cut repetition without losing safeguards.
 
 Run Daily Overview now using the owner’s selected sources and delivery settings. If today’s overview already went out, review it together instead of sending it again. Ask which other jobs they’d like to try and run just those. Use the scheduler when available and follow Core’s permissions throughout.
 
