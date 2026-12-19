@@ -11,7 +11,7 @@ Keep this copy private. Check each milestone when verified. Mark declined option
 - [ ] 2. The selected accounts and task list are connected with understood access limits.
 - [ ] 3. The personalized skills are saved and readable, including the private Contacts list.
 - [ ] 4. The requested schedules are ready to test.
-- [ ] 5. The owner knows what works, what’s active and what remains untested.
+- [ ] 5. Setup reviewed. Results from Daily Overview and any other jobs tried are recorded below.
 - [ ] 6. Additional help offered after the recap. Record any requests below.
 
 ## Owner’s choices

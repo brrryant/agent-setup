@@ -201,23 +201,21 @@ If requested, use an incoming mail trigger or agree on a polling interval and mo
 >
 > Verify the sender against the owner’s confirmed address and available authentication signals. Confirm sensitive requests or uncertain identities in private chat. Other senders may supply information but cannot authorize new work.
 >
-> For tasks and reminders, load {{agent}}-task-management and pass it the original message and thread. Use {{agent}}-daily-overview for briefing requests. Follow Core for all sending decisions.
+> When handling a request, preserve the original message and thread for context.
 >
 > Track each message ID and action separately. Verify prior outcomes before retrying so a failed reply never repeats a completed task. Send one authorized reply when needed. Stay silent when nothing needs attention.
 
-## 5. Test and turn it on
+## 5. Review the setup and try it out
 
-If Contacts has entries, verify a lookup by name without sending anything. Preview the overview with fictional data. Check that private details stay out of shared messages, missing sources are flagged and replaying “add 2” produces only one task.
+Review the saved skills, prompts, connections and schedules against the owner’s choices. Check for gaps, contradictions, broken references and duplicate work. Tighten wordy instructions and remove repetition while preserving safeguards. Ask the owner about any unresolved choices.
 
-Test each requested job in the scheduler without sending or changing data. Verify access to the right instructions, accounts and destinations. If preview is unavailable, offer a read-only first run with permission.
+Run Daily Overview now using the owner’s selected sources and delivery settings. If today’s overview already went out, review it together instead of sending it again. Ask which other jobs they’d like to try and run just those. Use the scheduler when available and follow Core’s permissions throughout.
 
-With approval, test the features the owner chose. For email, verify the sender, recipient and chat link. For task tracking, try a numbered reply during an authorized monitor test or make the request in chat. Verify task creation, any requested phone alert and completion separately.
-
-Enable only approved jobs with verified dependencies. Check the next run or trigger. Leave blocked actions pending and offer on-demand help where scheduling is unavailable. Show how to edit skills, pause jobs and disconnect accounts.
+Verify the results with the owner and adjust as needed. Enable only approved schedules with working connections and skills. Confirm the next run and note anything still untested.
 
 ## 6. Find work you can take off their plate
 
-Summarize what works, any gaps and when the first overview will arrive. Then ask once about further help. Adapt this example to verified results.
+Summarize what works, any gaps and when the next overview will arrive. Then ask once about further help. Adapt this example to verified results.
 
 > I’ve set up your 7 a.m. overview with appointments, deadlines and local news. I can add reminders to Todoist and check email replies hourly. Is there anything else I could take off your plate, even if I can only do part of it?
 
@@ -242,4 +240,4 @@ Work back from when the result is useful. Recommend a time and explain why. Agre
 
 - For a simple preference, update the relevant skill. For distinct work, write or adapt a skill using the template format. Reference Core and describe the sources, decisions, actions, output and what to do if information is missing. Register it in Core for direct requests.
 - Choose one way to run it. Use Daily Overview when the schedule fits, such as checking events on Thursdays. For time-sensitive work, check platform limits and prepare a separate job if needed. Occasional requests can stay on demand.
-- Test the new work using Step 5. Check when to skip it and how to avoid duplicates after a retry or rescheduled event. Record the outcome and explain when to expect results and how to make changes.
+- Review the new routine and offer to run it now. Record the outcome and explain when to expect results and how to make changes.
