@@ -6,7 +6,9 @@ Give your personal agent [SKILL.md](SKILL.md) in a private conversation and ask 
 
 > Run this setup skill with me. You’re the assistant I want to set up. Walk me through one step at a time and verify what works.
 
-The guide covers a dedicated Gmail account, calendar access, task tracking and privacy settings. It includes three skill templates (Core, Daily Overview and Task Management) and two scheduled prompts (Daily Overview and Email Monitor).
+The guide covers a dedicated Gmail account, calendar access, task tracking and privacy settings. It includes four skill templates (Core, Daily Overview, Task Management and Contacts) and two scheduled prompts (Daily Overview and Email Monitor).
+
+Contacts starts with a few people you email often. Your agent adds names and email addresses as you provide or confirm them in conversation. Saving an address doesn’t grant permission to send.
 
 After setup, your agent asks what else you’d like to automate. It can write a new skill, suggest when to run it and test it with you before turning it on. It can find local events, track replies for a recurring gathering or prepare a shopping list. You decide what it can handle and what needs your approval.
 

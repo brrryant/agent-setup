@@ -9,7 +9,7 @@ Keep this copy private. Check each milestone when verified. Mark declined option
 
 - [ ] 1. The owner has chosen what to include in their overview and when to receive it.
 - [ ] 2. The selected accounts and task list are connected with understood access limits.
-- [ ] 3. The personalized skills are saved and readable.
+- [ ] 3. The personalized skills are saved and readable, including the private Contacts list.
 - [ ] 4. The requested schedules are ready to test.
 - [ ] 5. The owner knows what works, what’s active and what remains untested.
 - [ ] 6. Additional help offered after the recap. Record any requests below.

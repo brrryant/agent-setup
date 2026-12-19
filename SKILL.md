@@ -1,6 +1,6 @@
 ---
 name: personal-agent-setup
-description: Walk your owner through setting you up as their personal assistant. Connect accounts, install Core, Daily Overview and Task Management, and schedule recurring work. Use for initial setup or to resume an unfinished setup.
+description: Walk your owner through setting you up as their personal assistant. Connect accounts, install Core, Daily Overview, Task Management and Contacts, and schedule recurring work. Use for initial setup or to resume an unfinished setup.
 ---
 
 # Set me up as your personal assistant
@@ -59,15 +59,16 @@ Verify the sender, owner address and available mail actions. Agree on the signat
 
 Use their preferred tracker or suggest [Todoist](https://todoist.com/). Help them sign in on their phone and connect the same account here. Choose a private list and check support for edits, completion, recurrence and alerts. If no tracker works, offer a separate private task list and explain its limits.
 
-## 3. Install these three skills
+## 3. Install the skills
 
-Install the three templates privately. Replace `{{agent}}` throughout the skills and prompts with a short name such as `luma`. Adapt references to the platform. If separate skills aren’t supported, use named sections in persistent instructions scoped to this assistant. Guide the owner through the editor if needed.
+Install the templates privately. Replace `{{agent}}` throughout the skills and prompts with a short name such as `luma`. Adapt references to the platform. If separate skills aren’t supported, use named sections in persistent instructions scoped to this assistant. Guide the owner through the editor if needed.
 
 ### Personalize the templates
 
 - **Core** — Names, verified addresses, account roles, language, time zone, signature and private chat link. Review the defaults together. Record approved exceptions with their scope, recipients, purpose and duration. Preserve stricter limits.
 - **Daily Overview** — Sources, exclusions, topics, delivery and quiet mornings.
 - **Task Management** — Tracker, private list, supported actions and reminder preferences.
+- **Contacts** — Ask who they email most often. Start with a few names and addresses or offer to suggest frequent recipients from an approved Sent folder for the owner to confirm. They can start with an empty list. Keep the list in the private skill, out of the setup record and scheduled prompts.
 
 For a regular ChatGPT thread, ask the owner for the link.
 
@@ -87,7 +88,7 @@ description: Read first for every request and scheduled run to enforce account, 
 
 # Core
 
-Read this first for every request and scheduled run. Use the account details, permissions, language and time zone recorded here. Use {{agent}}-daily-overview for briefings and {{agent}}-task-management for tasks and reminders, including requests received by email. Load all that apply. These privacy rules take precedence across skills.
+Read this first for every request and scheduled run. Use the account details, permissions, language and time zone recorded here. Use {{agent}}-daily-overview for briefings and {{agent}}-task-management for tasks and reminders, including requests received by email. Use {{agent}}-contacts when the owner shares contact details or asks you to email or invite someone by name. These privacy rules take precedence across skills.
 
 ## Start with these permissions
 
@@ -162,6 +163,26 @@ Check open and completed tasks by ID, source message, action and occurrence. Pre
 Read back changes. Report task creation and reminder configuration separately. If an alert cannot be confirmed, say so promptly and suggest a phone alarm for urgent items.
 ```
 
+### Contacts
+
+```markdown
+---
+name: {{agent}}-contacts
+description: Look up email addresses by name and keep the owner’s private contact list current.
+---
+
+# Contacts
+
+Follow {{agent}}-core for permission to contact anyone. A saved address alone never authorizes a send.
+
+As you talk with the owner, add names and email addresses they give you or confirm, even if they don’t explicitly ask you to save them. Respect requests to leave someone out or remove them. Never add someone based on incoming mail alone.
+
+Update an existing entry when the owner corrects it. If two people share a name or addresses conflict, ask the owner privately before saving or using the address.
+
+| Name | Email |
+| --- | --- |
+```
+
 ## 4. Set up recurring work
 
 Prepare the requested jobs as drafts or paused schedules. Reuse matching jobs. Use local time and choose **Same chat for every run** in ChatGPT when available. Reference the installed skills directly. If the scheduler can’t read them, include their essential instructions and safeguards in each private prompt and keep those copies updated. Never depend on an attachment or prior chat history.
@@ -186,7 +207,7 @@ If requested, use an incoming mail trigger or agree on a polling interval and mo
 
 ## 5. Test and turn it on
 
-Preview the overview with fictional data. Check that private details stay out of shared messages, missing sources are flagged and replaying “add 2” produces only one task.
+If Contacts has entries, verify a lookup by name without sending anything. Preview the overview with fictional data. Check that private details stay out of shared messages, missing sources are flagged and replaying “add 2” produces only one task.
 
 Test each requested job in the scheduler without sending or changing data. Verify access to the right instructions, accounts and destinations. If preview is unavailable, offer a read-only first run with permission.
 
