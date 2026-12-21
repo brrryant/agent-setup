@@ -61,7 +61,9 @@ Use their preferred tracker or suggest [Todoist](https://todoist.com/). Help the
 
 ## 3. Install the skills
 
-Install the templates privately. Replace `{{agent}}` throughout the skills and prompts with a short name such as `luma`. Adapt references to the platform. If separate skills aren’t supported, use named sections in persistent instructions scoped to this assistant. Guide the owner through the editor if needed.
+Start with a complete private copy of each skill and scheduled prompt the owner wants. Preserve all applicable instructions and safeguards. Change behavior only to honor the owner’s choices or accommodate a platform limitation. Note meaningful changes and why in the setup record.
+
+Replace `{{agent}}` throughout the skills and prompts with a short name such as `luma`. Adapt references to the platform. If separate skills aren’t supported, use named sections in persistent instructions scoped to this assistant. Guide the owner through the editor if needed.
 
 ### Personalize the templates
 
@@ -137,7 +139,7 @@ Read {{agent}}-core. Use {{agent}}-task-management for the task review. Check to
 
 Run linked skills due this morning once. For independently scheduled routines, use their latest results. Report any missing skill, unavailable source or failed routine privately and continue with what you can verify.
 
-Lead with the most urgent decision. Combine related updates and give times, preparation and deadlines. Include requested news or events with dated source links. Say what changed, what you handled and what still needs approval. Number suggested tasks and label drafts. Aim for under 200 words unless the owner prefers otherwise.
+Lead with the most urgent decision. Combine related updates and give times, preparation and deadlines. Include requested news or events with dated source links. Say what changed, what you handled and what still needs approval. Look for new tasks in email and calendar events. Number the suggestions so the owner can approve them by replying “add 2” or “add both.” Label drafts. Aim for under 200 words unless the owner prefers otherwise.
 
 Deliver privately to the owner once per local date. Follow their quiet-morning preference only after a complete check. For email, follow Core and use `[Daily Overview] YYYY-MM-DD`. Invite replies only if monitoring works. Keep the numbered list tied to the delivered message. Advance each successful source’s review time after delivery or an agreed quiet skip.
 ```
@@ -207,7 +209,7 @@ If requested, use an incoming mail trigger or agree on a polling interval and mo
 
 ## 5. Review the setup and try it out
 
-Review the saved skills, prompts, connections and schedules against the owner’s choices. Check for gaps, contradictions, broken references and duplicate work. Ask the owner about any unresolved choices.
+Compare each saved skill and scheduled prompt with its original template. Restore any instructions or safeguards lost during personalization. Check the whole setup against the owner’s choices, including connections and schedules. Resolve contradictions, broken references and duplicate work. Ask the owner about any unresolved choices.
 
 Read each skill from the owner’s perspective. They should be able to tell at a glance what it does, when it runs and what needs their approval. Rewrite awkward or vague instructions in plain language and cut repetition without losing safeguards.
 
